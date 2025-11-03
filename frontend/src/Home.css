@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background-color: var(--bg);
+    height: 7vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+nav > h1 {
+    margin: 0;
+    margin-left: 1%;
+}
+
+nav > a:first-of-type {
+    margin-left: auto;
+    margin-right: 1%;
+    font-weight: 700;
+}
+
+nav > a:last-of-type {
+    margin-right: 1%;
+}
+
+nav > a:last-of-type:hover {
+    cursor: pointer;
+}
+
+section {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 1%;
+}
+
+.card {
+    background-color: var(--border);
+    border-radius: 16px;
+    width: 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 2%;
+    margin-bottom: 2%;
+}
+
+.likes {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-around;
+}
+
+hr {
+    width: 90%;
+}
